@@ -1,6 +1,6 @@
 import{test,expect} from '@playwright/test'
 
-test.only("Login",async({page})=>{
+test("Login",async({page})=>{
     await page.goto("https://rahulshettyacademy.com/client/#/auth/login");
     const emailTextBox=page.locator("#userEmail");
     const password=page.locator("#userPassword");
