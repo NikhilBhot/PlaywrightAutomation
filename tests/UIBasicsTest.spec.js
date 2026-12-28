@@ -1,6 +1,6 @@
 //import {test} from '@playwright/test'
 const {test,expect,chromium} =require('@playwright/test');
-const { clear } = require('node:console');
+
 
 test('First Playwright Test',async()=>{
     const browser=await chromium.launch();
