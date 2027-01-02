@@ -18,5 +18,7 @@ test.only("Static DropDown UI-Control",async({page})=>{
     await page.locator("#terms").check();
     await page.waitForTimeout(3000);
     await expect(page.locator("#terms")).toBeChecked();
+    await page.locator("#terms").uncheck();
+    await expect(page.locator("#terms")).not.toBeChecked();
 }) 
 
