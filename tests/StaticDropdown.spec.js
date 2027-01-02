@@ -13,5 +13,10 @@ test.only("Static DropDown UI-Control",async({page})=>{
     await expect(page.locator(".radiotextsty").last()).toBeChecked();
     const checkOrNot=await page.locator(".radiotextsty").last().isChecked();
     expect(checkOrNot).toBeTruthy();
+
+    //CheckBox
+    await page.locator("#terms").check();
+    await page.waitForTimeout(3000);
+    await expect(page.locator("#terms")).toBeChecked();
 }) 
 
